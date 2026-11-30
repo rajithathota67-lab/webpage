@@ -1,0 +1,164 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f5ff;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #142d4e;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #54d6ff;
+}
+
+/* Home Section */
+.home {
+    background-color: #d9edff;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.home h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.home span {
+    color: #0077b6;
+}
+
+.home h3 {
+    margin-bottom: 15px;
+}
+
+.home p {
+    margin-bottom: 25px;
+}
+
+.btn {
+    background-color: #0077b6;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+}
+
+.btn:hover {
+    background-color: #142d4e;
+}
+
+/* Common Sections */
+section {
+    padding: 45px 25px;
+    text-align: center;
+}
+
+section h2 {
+    color: #142d4e;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+/* About Section */
+#about p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+/* Cards */
+.card {
+    background-color: white;
+    padding: 25px;
+    margin: 15px auto;
+    max-width: 600px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #b8c9dc;
+}
+
+.card h3 {
+    color: #0077b6;
+    margin-bottom: 12px;
+}
+
+.card p {
+    line-height: 1.8;
+}
+
+/* Skills */
+.skills-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skills-list div {
+    background-color: #0077b6;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+.skills-list div:hover {
+    background-color: #142d4e;
+}
+
+/* Contact */
+#contact {
+    background-color: #d9edff;
+    line-height: 2;
+}
+
+/* Footer */
+footer {
+    background-color: #142d4e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .home h2 {
+        font-size: 26px;
+    }
+
+    section {
+        padding: 30px 15px;
+    }
+}
